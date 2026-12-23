@@ -69,7 +69,7 @@ export default function Galeria() {
             id="galeria-title"
             className="mt-3 font-display text-3xl font-black tracking-tight text-white sm:text-4xl"
           >
-            Galería NovaFitness GYM
+            Conoce nuestro gimnasio Nova Fitness
           </h2>
           <p className="mt-3 text-base text-zinc-400">
             Espacio preparado para cargar las fotografías reales del gimnasio directamente desde{' '}
