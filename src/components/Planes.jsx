@@ -79,9 +79,11 @@ export default function Planes() {
                     <span className="text-sm font-medium text-zinc-400">{plan.periodo}</span>
                   </div>
 
-                  <p className="mt-1.5 text-sm font-semibold text-gold-soft/90">
-                    {plan.subtexto}
-                  </p>
+                  {plan.subtexto && (
+                    <p className="mt-1.5 text-sm font-semibold text-gold-soft/90">
+                      {plan.subtexto}
+                    </p>
+                  )}
 
                   <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5 text-sm text-zinc-300">
                     {plan.detalles.map((detalle) => (
